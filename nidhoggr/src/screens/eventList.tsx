@@ -21,7 +21,7 @@ export function EventListScreen() {
   ];
 
   const renderItem = ({ item }) => (
-    <TouchableOpacity style={styles.eventItem}>
+    <TouchableOpacity style={styles.eventItem} onPress={() => {navigation.navigate('Points')}}>
       <View style={styles.avatar}>
         <Text style={styles.avatarText}>{item.name[0].toUpperCase()}</Text>
       </View>
